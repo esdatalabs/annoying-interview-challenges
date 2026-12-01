@@ -57,7 +57,7 @@ func validate(phrase string) bool {
 func normalize(word string) string {
 
 	//replace non letter
-	reg, _ := regexp.Compile(`[^a-zA-Z0-9]+`)
+	reg, _ := regexp.Compile(`[^a-zA-Z0-9.]+`)
 	normalized := reg.ReplaceAllString(word, "")
 
 	//make everything lowercase
