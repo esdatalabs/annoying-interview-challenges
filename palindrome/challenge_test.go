@@ -36,8 +36,10 @@ var suite2 = []allowed{
 	{"", false},
 	//Words must be alphabetical
 	{"&es_", false},
-	//Valid palindrome
-	{"Mr. Owl ate my metal worm", true},
+	//Contains invalid character (.)
+	{"Mr. Owl ate my metal worm", false},
+	//Valid
+	{"MrOwlatemymetalworm", true},
 }
 
 func Test_eligibleWordPairs(t *testing.T) {
